@@ -1,0 +1,50 @@
+{
+
+  "profile": {
+    "name": "Milly Dzukou",
+    "title": "Full Stack Developer | ML Engineering Student",
+    "location": "Calgary, AB",
+    "email": "milly.dev@email.com",
+    "github": "https://github.com/yourusername",
+    "linkedin": "https://linkedin.com/in/yourusername",
+    "summary": "Engineering student focused on digital oilfield solutions, combining C++, Django, and ML to optimize production data."
+  },
+
+
+  "skills": [
+  { "category": "Languages", "items": ["Python", "JavaScript", "C++", "MATLAB", "SQL"] },
+  { "category": "Frameworks", "items": ["React", "Django", "Node.js", "Tailwind CSS"] },
+  { "category": "Tools", "items": ["Git", "Docker", "PostgreSQL", "Apache Airflow"] }
+],
+
+"projects": [
+  {
+    "id": 1,
+    "title": "Virtual Flow Metering Dashboard",
+    "description": "A real-time monitoring tool using the Equinor Volve dataset to predict oil flow rates.",
+    "tech": ["React", "Django", "XGBoost", "PostgreSQL"],
+    "highlights": [
+      "Built an ETL pipeline to process 50k+ rows of SCADA sensor data.",
+      "Achieved 94% accuracy in flow prediction using a Random Forest model.",
+      "Visualized real-time vs. predicted data using D3.js."
+    ],
+    "link": "https://github.com/yourusername/vfm-project"
+  }
+],
+"education": [
+  {
+    "school": "Your University Name",
+    "degree": "Bachelor of Science in Engineering / Computer Science",
+    "date": "2022 - 2026 (Expected)",
+    "coursework": ["Numerical Methods", "Database Systems", "Machine Learning", "Object-Oriented Programming"]
+  }
+],
+"experience": [
+  {
+    "school": "Your University Name",
+    "degree": "Bachelor of Science in Engineering / Computer Science",
+    "date": "2022 - 2026 (Expected)",
+    "coursework": ["Numerical Methods", "Database Systems", "Machine Learning", "Object-Oriented Programming"]
+  }
+]
+}
