@@ -1,12 +1,12 @@
 import Header from "./components/header";
-import Footer from "./components/footer";
 
-const App = () =>{
+const App = () => {
   return (
     <div>
       <Header />
-      <main></main>
-      <Footer />
+      <main>
+
+      </main>
     </div>)
 }
 
