@@ -1,6 +1,6 @@
 {
 
-  "education": [
+  "educationData": [
   {
     "school": "Your University Name",
     "degree": "Bachelor of Science in Engineering / Computer Science",
@@ -22,28 +22,27 @@
   "github": "https://github.com/millydzukou"
 },
 
-  "profile": {
-    "sofwareEngineer": {
+  "profileData": {
+    "softwareEngineer": {
     "title": "Software Engineer | Machine Learning Engineer",
     "summary": "Engineering student focused on digital oilfield solutions, combining C++, Django, and ML to optimize production data."
     },
     "PetroleumEngineer": {
       "title": "Petroleum Engineer",
       "summary": "Motivated early-career Engineer with an academic background in Oil & Gas Production Engineering and graduate training in Software Engineering, eager to apply engineering fundamentals and data-driven problem-solving to pipeline integrity and safety. Strong academic foundation in fluid mechanics, pressure analysis, reservoir engineering, and production systems, complemented by skills in Python, "
+  }
   },
 
-
-  "skills": {
+  "skillsData": {
       "softwarEngineer":
         [
           { "category": "Languages", "items": ["Python", "JavaScript", "C++", "MATLAB", "SQL"] },
           { "category": "Frameworks", "items": ["React", "Django", "Node.js", "Tailwind CSS"] },
           { "category": "Tools", "items": ["Git", "Docker", "PostgreSQL", "Apache Airflow"] }
         ]
-      }
-  },
+      },
 
-"projects": [
+"projectsData": [
   {
     "id": 1,
     "title": "Virtual Flow Metering Dashboard",
@@ -58,7 +57,7 @@
   }
 ],
 
-"experience": {
+"experienceData": {
   "softwareEngineer": [
     {
       "company": "Tech Solutions Inc.",

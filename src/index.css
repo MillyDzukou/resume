@@ -1,1 +1,7 @@
+@import url('https://googleapis.com');
 @import "tailwindcss";
+
+@theme {
+    /* This redefines Tailwind's default sans-serif font to DM Sans */
+  --font-sans: 'Roboto', sans-serif;
+}
