@@ -1,21 +1,47 @@
 {
 
+  "education": [
+  {
+    "school": "Your University Name",
+    "degree": "Bachelor of Science in Engineering / Computer Science",
+    "date": "2022 - 2026 (Expected)",
+    "coursework": ["Numerical Methods", "Database Systems", "Machine Learning", "Object-Oriented Programming"]
+  },
+  {
+    "school": "Your University Name",
+    "degree": "Bachelor of Science in Engineering / Computer Science",
+    "date": "2022 - 2026 (Expected)",
+    "coursework": ["Numerical Methods", "Database Systems", "Machine Learning", "Object-Oriented Programming"]
+  }
+],
+
+"contact": {
+  "phone": "+1 403 604 2866",
+  "email": "dzukoumilly@gmail.com",
+  "linkedin": "https://linkedin.com/in/millydzukou",
+  "github": "https://github.com/millydzukou"
+},
+
   "profile": {
-    "name": "Milly Dzukou",
-    "title": "Full Stack Developer | ML Engineering Student",
-    "location": "Calgary, AB",
-    "email": "milly.dev@email.com",
-    "github": "https://github.com/yourusername",
-    "linkedin": "https://linkedin.com/in/yourusername",
+    "sofwareEngineer": {
+    "title": "Software Engineer | Machine Learning Engineer",
     "summary": "Engineering student focused on digital oilfield solutions, combining C++, Django, and ML to optimize production data."
+    },
+    "PetroleumEngineer": {
+      "title": "Petroleum Engineer",
+      "summary": "Motivated early-career Engineer with an academic background in Oil & Gas Production Engineering and graduate training in Software Engineering, eager to apply engineering fundamentals and data-driven problem-solving to pipeline integrity and safety. Strong academic foundation in fluid mechanics, pressure analysis, reservoir engineering, and production systems, complemented by skills in Python, "
   },
 
 
-  "skills": [
-  { "category": "Languages", "items": ["Python", "JavaScript", "C++", "MATLAB", "SQL"] },
-  { "category": "Frameworks", "items": ["React", "Django", "Node.js", "Tailwind CSS"] },
-  { "category": "Tools", "items": ["Git", "Docker", "PostgreSQL", "Apache Airflow"] }
-],
+  "skills": {
+      "softwarEngineer":
+        [
+          { "category": "Languages", "items": ["Python", "JavaScript", "C++", "MATLAB", "SQL"] },
+          { "category": "Frameworks", "items": ["React", "Django", "Node.js", "Tailwind CSS"] },
+          { "category": "Tools", "items": ["Git", "Docker", "PostgreSQL", "Apache Airflow"] }
+        ]
+      }
+  },
 
 "projects": [
   {
@@ -31,20 +57,91 @@
     "link": "https://github.com/yourusername/vfm-project"
   }
 ],
-"education": [
-  {
-    "school": "Your University Name",
-    "degree": "Bachelor of Science in Engineering / Computer Science",
-    "date": "2022 - 2026 (Expected)",
-    "coursework": ["Numerical Methods", "Database Systems", "Machine Learning", "Object-Oriented Programming"]
-  }
-],
-"experience": [
-  {
-    "school": "Your University Name",
-    "degree": "Bachelor of Science in Engineering / Computer Science",
-    "date": "2022 - 2026 (Expected)",
-    "coursework": ["Numerical Methods", "Database Systems", "Machine Learning", "Object-Oriented Programming"]
-  }
-]
+
+"experience": {
+  "softwareEngineer": [
+    {
+      "company": "Tech Solutions Inc.",
+      "role": "Software Engineer Intern",
+      "date": "May 2025 - Aug 2025",
+      "responsibilities": [
+        "Developed a web application using React and Django to streamline internal workflows.",
+        "Implemented machine learning models to predict user behavior, improving engagement by 15%.",
+        "Collaborated with cross-functional teams to integrate APIs and enhance system performance."
+      ]
+    },
+    {
+      "company": "Data Analytics Co.",
+      "role": "Machine Learning Intern",
+      "date": "Jan 2025 - Apr 2025",
+      "responsibilities": [
+        "Built and optimized machine learning models for predictive analytics.",
+        "Processed large datasets using Python and SQL to extract actionable insights.",
+        "Presented findings to stakeholders, leading to data-driven decision-making."
+      ]
+    },
+    {
+      "company": "Web Innovations LLC",
+      "role": "Full Stack Developer Intern",
+      "date": "Sep 2024 - Dec 2024",
+      "responsibilities": [
+        "Designed and implemented RESTful APIs using Django REST Framework.",
+        "Developed responsive front-end components with React and Tailwind CSS.",
+        "Conducted code reviews and collaborated on version control using Git."
+      ]
+    },
+    {
+      "company": "AI Research Lab",
+      "role": "Data Science Intern",
+      "date": "Jun 2024 - Aug 2024",
+      "responsibilities": [
+        "Analyzed large datasets to identify trends and patterns.",
+        "Developed predictive models using machine learning algorithms.",
+        "Created visualizations to communicate findings to non-technical stakeholders."
+      ]
+    }
+  ],
+  "petroleumEngineer": [
+    {
+      "company": "Energy Corp.",
+      "role": "Production Engineer Intern",
+      "date": "May 2024 - Aug 2024",
+      "responsibilities": [
+        "Analyzed production data to optimize oil recovery rates.",
+        "Conducted reservoir simulations to forecast production scenarios.",
+        "Collaborated with field engineers to implement cost-effective solutions."
+      ]
+    },
+    {
+      "company": "Oil & Gas Solutions",
+      "role": "Reservoir Engineer Intern",
+      "date": "Jan 2024 - Apr 2024",
+      "responsibilities": [
+        "Performed reservoir modeling and simulation to evaluate field performance.",
+        "Assisted in the design of enhanced oil recovery techniques.",
+        "Prepared technical reports and presented findings to senior engineers."
+      ]
+    },
+    {
+      "company": "Pipeline Integrity Services",
+      "role": "Pipeline Engineer Intern",
+      "date": "Sep 2023 - Dec 2023",
+      "responsibilities": [
+        "Monitored pipeline integrity and conducted risk assessments.",
+        "Developed maintenance schedules based on data analysis.",
+        "Collaborated with cross-functional teams to ensure compliance with safety standards."
+      ]
+    },
+    {
+      "company": "Drilling Solutions Inc.",
+      "role": "Drilling Engineer Intern",
+      "date": "Jun 2023 - Aug 2023",
+      "responsibilities": [
+        "Assisted in the planning and execution of drilling operations.",
+        "Analyzed drilling data to optimize performance and reduce costs.",
+        "Worked with geologists and engineers to ensure safe and efficient drilling practices."
+      ]
+    }
+  ]
+}
 }
