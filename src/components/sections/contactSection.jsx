@@ -1,6 +1,6 @@
 const ContactSection = () => {
     return (
-        <div id="contact" className="py-16 md:py-24 bg-white text-gray-800 flex items-center justify-center p-6 selection:bg-blue-600 selection:text-white">
+        <div id="contact" className="min-h-[calc(100vh-4rem)] py-16 md:py-24 bg-white text-gray-800 flex items-center justify-center p-6 selection:bg-blue-600 selection:text-white">
             <div className="max-w-4xl w-full space-y-8 md:space-y-10 text-center sm:text-left">
 
                 {/* SECTION HEADER */}
@@ -22,7 +22,7 @@ const ContactSection = () => {
                 {/* ACTION HOOKS */}
                 <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 pt-4">
                     <a
-                        href="mailto:milly@example.com"
+                        href="mailto:dzukoumilly@gmail.com"
                         className="bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-6 py-3.5 rounded-xl transition-colors shadow-sm inline-block"
                     >
                         Send Direct Email

@@ -16,7 +16,7 @@ const SkillsSection = () => {
     ];
 
     return (
-        <div id="skills" className="py-16 md:py-24 bg-white text-gray-800 flex items-center justify-center p-6 selection:bg-blue-600 selection:text-white">
+        <div id="skills" className="min-h-[calc(100vh-4rem)] py-16 md:py-24 bg-white text-gray-800 flex items-center justify-center p-6 selection:bg-blue-600 selection:text-white">
             <div className="max-w-4xl w-full space-y-8 md:space-y-12">
 
                 {/* SECTION HEADER */}

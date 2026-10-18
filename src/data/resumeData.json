@@ -2,16 +2,16 @@
 
   "educationData": [
   {
-    "school": "Your University Name",
-    "degree": "Bachelor of Science in Engineering / Computer Science",
-    "date": "2022 - 2026 (Expected)",
-    "coursework": ["Numerical Methods", "Database Systems", "Machine Learning", "Object-Oriented Programming"]
+    "degree": "Master degree in Software Engineering",
+    "school": "University of Calgary",
+    "date": "2025 - 2026 (Expected)",
+    "coursework": ["Software architecture", "Database Systems", "Machine Learning", "project management"]
   },
   {
-    "school": "Your University Name",
-    "degree": "Bachelor of Science in Engineering / Computer Science",
-    "date": "2022 - 2026 (Expected)",
-    "coursework": ["Numerical Methods", "Database Systems", "Machine Learning", "Object-Oriented Programming"]
+    "school": "University of Maroua",
+    "degree": "Master of engineering in Petroleum Engineering",
+    "date": "2015 - 2021",
+    "coursework": ["Oil and Gas Production", "Well test", "Well Completion", "EOR"]
   }
 ],
 
@@ -25,7 +25,7 @@
   "profileData": {
     "softwareEngineer": {
     "title": "Software Engineer | Machine Learning Engineer",
-    "summary": "Engineering student focused on digital oilfield solutions, combining C++, Django, and ML to optimize production data."
+    "summary": "Results-oriented Software Engineer with a solid core foundation in designing, implementing, and testing modern web architectures. Focused on applying technical skills to optimize web performance, construct reliable application infrastructures, and integrate AI-driven capabilities into user applications. A highly adaptive team player committed to continuous learning, expanding technical capabilities, and delivering clean code, available for immediate employment."
     },
     "PetroleumEngineer": {
       "title": "Petroleum Engineer",

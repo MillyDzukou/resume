@@ -12,7 +12,7 @@ const Section = () => {
     return (
         <div>
             <ProfileSection profileData={resumeData.profileData.softwareEngineer} />
-            <EducationSection />
+            <EducationSection eduData={resumeData.educationData} />
             <SkillsSection />
             <ProjectsSection />
             <ExperienceSection />

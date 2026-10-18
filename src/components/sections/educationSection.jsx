@@ -1,4 +1,4 @@
-const EducationSection = () => {
+const EducationSection = ({ eduData }) => {
     const educationItems = [
         {
             degree: "Bachelor of Science in Computer Science",
@@ -9,7 +9,7 @@ const EducationSection = () => {
     ];
 
     return (
-        <div id="education" className="py-16 md:py-24 bg-gray-50 text-gray-800 flex items-center justify-center p-6 selection:bg-blue-600 selection:text-white">
+        <div id="education" className="min-h-[calc(100vh-4rem)] py-16 md:py-24 bg-gray-50 text-gray-800 flex items-center justify-center p-6 selection:bg-blue-600 selection:text-white">
             <div className="max-w-4xl w-full space-y-10">
 
                 {/* SECTION HEADER */}
@@ -20,17 +20,21 @@ const EducationSection = () => {
 
                 {/* CARDS LIST */}
                 <div className="space-y-8">
-                    {educationItems.map((edu, idx) => (
+                    {eduData.map((edu, idx) => (
                         <div key={idx} className="space-y-2">
                             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
                                 <h3 className="text-xl font-bold text-gray-900">{edu.degree}</h3>
                                 <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-white border border-gray-200 text-gray-500 self-start sm:self-auto shadow-sm">
-                                    {edu.period}
+                                    {edu.date}
                                 </span>
                             </div>
-                            <p className="text-sm font-medium text-blue-600">{edu.institution}</p>
+                            <p className="text-sm font-medium text-blue-600">{edu.school}</p>
                             <p className="text-base text-gray-600 font-light leading-relaxed max-w-3xl">
-                                {edu.details}
+                                {edu.coursework.map((course, idx) => (
+                                    <span key={idx} className="inline-block bg-gray-200 text-gray-700 text-xs font-medium px-2 py-1 rounded-md mr-2 mb-2">
+                                        {course}
+                                    </span>
+                                ))}
                             </p>
                         </div>
                     ))}

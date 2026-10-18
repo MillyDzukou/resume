@@ -15,7 +15,7 @@ const ExperienceSection = () => {
     ];
 
     return (
-        <div id="experience" className="py-16 md:py-24 bg-gray-50 text-gray-800 flex items-center justify-center p-6 selection:bg-blue-600 selection:text-white">
+        <div id="experience" className="min-h-[calc(100vh-4rem)] py-16 md:py-24 bg-gray-50 text-gray-800 flex items-center justify-center p-6 selection:bg-blue-600 selection:text-white">
             <div className="max-w-4xl w-full space-y-10">
 
                 {/* SECTION HEADER */}
@@ -25,7 +25,7 @@ const ExperienceSection = () => {
                 </div>
 
                 {/* TIMELINE LIST */}
-                <div className="space-y-10 relative before:absolute before:inset-y-0 before:left-3 before:w-0.5 before:bg-gray-200">
+                <div className=" space-y-10 relative before:absolute before:inset-y-0 before:left-3 before:w-0.5 before:bg-gray-200">
                     {experiences.map((exp, idx) => (
                         <div key={idx} className="relative pl-8 space-y-2 group">
                             {/* Timeline marker node */}

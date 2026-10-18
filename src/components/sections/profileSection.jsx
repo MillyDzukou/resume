@@ -1,7 +1,7 @@
 const ProfileSection = ({ profileData }) => {
     return (
         // Fits nicely under the sticky header without overtaking the entire long viewport
-        <div id="profile" className="py-16 md:py-24 bg-gray-50 text-gray-800 flex items-center justify-center p-6 selection:bg-blue-600 selection:text-white">
+        <div id="profile" className="min-h-[calc(100vh-4rem)] py-16 md:py-24 bg-gray-50 text-gray-800 flex items-center justify-center p-6 selection:bg-blue-600 selection:text-white">
 
             {/* Centered layout with a more controlled maximum width */}
             <div className="max-w-4xl w-full space-y-8 md:space-y-10">
@@ -26,10 +26,7 @@ const ProfileSection = ({ profileData }) => {
                 {/* CORE SUMMARY: Concise multi-paragraph profile overview */}
                 <div className="space-y-4 text-base md:text-lg text-gray-600 font-light leading-relaxed max-w-3xl">
                     <p>
-                        I am a software engineer focused on designing fluid digital ecosystems. I partner with technical teams to abstract complex system requirements into pristine, sustainable, and highly optimized web interfaces.
-                    </p>
-                    <p className="text-sm md:text-base text-gray-500 font-normal">
-                        My engineering philosophy blends reliable algorithms with interface elegance to deliver maintainable codebases that are thoroughly documented and scale seamlessly.
+                        {profileData.summary}
                     </p>
                 </div>
 

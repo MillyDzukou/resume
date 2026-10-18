@@ -9,11 +9,21 @@ const ProjectsSection = () => {
             title: "E-Commerce Orchestration Engine",
             description: "A headless commerce backend system serving microservices seamlessly. Built to sustain high traffic spikes while managing deterministic transactional pipelines.",
             tags: ["Node.js", "GraphQL", "PostgreSQL", "Docker"]
+        },
+        {
+            title: "Enterprise Analytics Dashboard",
+            description: "A real-time data visualization platform processing millions of metrics daily. Designed with optimized React rendering patterns and synchronized web sockets.",
+            tags: ["React", "TypeScript", "Tailwind CSS", "Chart.js"]
+        },
+        {
+            title: "E-Commerce Orchestration Engine",
+            description: "A headless commerce backend system serving microservices seamlessly. Built to sustain high traffic spikes while managing deterministic transactional pipelines.",
+            tags: ["Node.js", "GraphQL", "PostgreSQL", "Docker"]
         }
     ];
 
     return (
-        <div id="projects" className="py-16 md:py-24 bg-white text-gray-800 flex items-center justify-center p-6 selection:bg-blue-600 selection:text-white">
+        <div id="projects" className="min-h-[calc(100vh-4rem)] py-16 md:py-24 bg-white text-gray-800 flex items-center justify-center p-6 selection:bg-blue-600 selection:text-white">
             <div className="max-w-4xl w-full space-y-10">
 
                 {/* SECTION HEADER */}
